@@ -1,0 +1,10 @@
+File,Nodes,Edges,SCC_Count,LongestPathLength,Time_ms,Path
+tasks_large_1.json,30,34,30,75,000,96,[L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26, L27, L28, L29, L30]
+tasks_large_2.json,40,47,40,100,000,7,[L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26, L27, L28, L29, L30, L31, L32, L33, L34, L35, L36, L37, L38, L39, L40]
+tasks_large_3.json,50,58,50,125,000,7,[L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L25, L26, L27, L28, L29, L30, L31, L32, L33, L34, L35, L36, L37, L38, L39, L40, L41, L42, L43, L44, L45, L46, L47, L48, L49, L50]
+tasks_medium_1.json,14,14,14,35,000,7,[T1, T2, T6, T7, T3, T4, T5, T8, T9, T10, T11, T12, T13, T14]
+tasks_medium_2.json,17,18,10,2,500,6,[T4]
+tasks_medium_3.json,20,19,12,20,000,5,[N13, N14, N15, N16, N17, N18, N19, N20]
+tasks_small_1.json,6,6,6,12,500,3,[A, B, D, E, F]
+tasks_small_2.json,8,8,6,2,500,3,[A]
+tasks_small_3.json,10,9,10,15,000,4,[A, B, D, E, F, G]

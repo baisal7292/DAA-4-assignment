@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "T1",
+      "duration": 2.3
+    },
+    {
+      "id": "T2",
+      "duration": 2.6
+    },
+    {
+      "id": "T3",
+      "duration": 2.9
+    },
+    {
+      "id": "T4",
+      "duration": 3.2
+    },
+    {
+      "id": "T5",
+      "duration": 3.5
+    },
+    {
+      "id": "T6",
+      "duration": 3.8
+    },
+    {
+      "id": "T7",
+      "duration": 4.1
+    },
+    {
+      "id": "T8",
+      "duration": 4.4
+    },
+    {
+      "id": "T9",
+      "duration": 4.7
+    },
+    {
+      "id": "T10",
+      "duration": 5.0
+    },
+    {
+      "id": "T11",
+      "duration": 5.3
+    },
+    {
+      "id": "T12",
+      "duration": 5.6
+    },
+    {
+      "id": "T13",
+      "duration": 5.9
+    },
+    {
+      "id": "T14",
+      "duration": 6.2
+    },
+    {
+      "id": "T15",
+      "duration": 6.5
+    },
+    {
+      "id": "T16",
+      "duration": 6.8
+    },
+    {
+      "id": "T17",
+      "duration": 7.1
+    }
+  ],
+  "edges": [
+    {
+      "from": "T1",
+      "to": "T2"
+    },
+    {
+      "from": "T2",
+      "to": "T3"
+    },
+    {
+      "from": "T3",
+      "to": "T1"
+    },
+    {
+      "from": "T3",
+      "to": "T4"
+    },
+    {
+      "from": "T4",
+      "to": "T5"
+    },
+    {
+      "from": "T5",
+      "to": "T6"
+    },
+    {
+      "from": "T6",
+      "to": "T7"
+    },
+    {
+      "from": "T7",
+      "to": "T4"
+    },
+    {
+      "from": "T8",
+      "to": "T9"
+    },
+    {
+      "from": "T9",
+      "to": "T10"
+    },
+    {
+      "from": "T10",
+      "to": "T8"
+    },
+    {
+      "from": "T10",
+      "to": "T11"
+    },
+    {
+      "from": "T11",
+      "to": "T12"
+    },
+    {
+      "from": "T12",
+      "to": "T13"
+    },
+    {
+      "from": "T13",
+      "to": "T14"
+    },
+    {
+      "from": "T14",
+      "to": "T15"
+    },
+    {
+      "from": "T15",
+      "to": "T16"
+    },
+    {
+      "from": "T16",
+      "to": "T17"
+    }
+  ]
+}

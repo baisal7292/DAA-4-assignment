@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "duration": 3.5
+    },
+    {
+      "id": "B",
+      "duration": 2.0
+    },
+    {
+      "id": "C",
+      "duration": 1.5
+    },
+    {
+      "id": "D",
+      "duration": 4.0
+    },
+    {
+      "id": "E",
+      "duration": 2.2
+    },
+    {
+      "id": "F",
+      "duration": 3.1
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B"
+    },
+    {
+      "from": "A",
+      "to": "C"
+    },
+    {
+      "from": "B",
+      "to": "D"
+    },
+    {
+      "from": "C",
+      "to": "D"
+    },
+    {
+      "from": "D",
+      "to": "E"
+    },
+    {
+      "from": "E",
+      "to": "F"
+    }
+  ]
+}

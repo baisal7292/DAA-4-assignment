@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "duration": 1.0
+    },
+    {
+      "id": "B",
+      "duration": 2.5
+    },
+    {
+      "id": "C",
+      "duration": 3.0
+    },
+    {
+      "id": "D",
+      "duration": 1.2
+    },
+    {
+      "id": "E",
+      "duration": 4.1
+    },
+    {
+      "id": "F",
+      "duration": 2.8
+    },
+    {
+      "id": "G",
+      "duration": 3.6
+    },
+    {
+      "id": "H",
+      "duration": 1.7
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B"
+    },
+    {
+      "from": "B",
+      "to": "C"
+    },
+    {
+      "from": "C",
+      "to": "A"
+    },
+    {
+      "from": "C",
+      "to": "D"
+    },
+    {
+      "from": "D",
+      "to": "E"
+    },
+    {
+      "from": "E",
+      "to": "F"
+    },
+    {
+      "from": "F",
+      "to": "G"
+    },
+    {
+      "from": "G",
+      "to": "H"
+    }
+  ]
+}

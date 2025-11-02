@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N1",
+      "duration": 1.9
+    },
+    {
+      "id": "N2",
+      "duration": 2.3
+    },
+    {
+      "id": "N3",
+      "duration": 2.7
+    },
+    {
+      "id": "N4",
+      "duration": 3.1
+    },
+    {
+      "id": "N5",
+      "duration": 1.5
+    },
+    {
+      "id": "N6",
+      "duration": 1.9
+    },
+    {
+      "id": "N7",
+      "duration": 2.3
+    },
+    {
+      "id": "N8",
+      "duration": 2.7
+    },
+    {
+      "id": "N9",
+      "duration": 3.1
+    },
+    {
+      "id": "N10",
+      "duration": 1.5
+    },
+    {
+      "id": "N11",
+      "duration": 1.9
+    },
+    {
+      "id": "N12",
+      "duration": 2.3
+    },
+    {
+      "id": "N13",
+      "duration": 2.7
+    },
+    {
+      "id": "N14",
+      "duration": 3.1
+    },
+    {
+      "id": "N15",
+      "duration": 1.5
+    },
+    {
+      "id": "N16",
+      "duration": 1.9
+    },
+    {
+      "id": "N17",
+      "duration": 2.3
+    },
+    {
+      "id": "N18",
+      "duration": 2.7
+    },
+    {
+      "id": "N19",
+      "duration": 3.1
+    },
+    {
+      "id": "N20",
+      "duration": 1.5
+    }
+  ],
+  "edges": [
+    {
+      "from": "N1",
+      "to": "N2"
+    },
+    {
+      "from": "N2",
+      "to": "N3"
+    },
+    {
+      "from": "N3",
+      "to": "N4"
+    },
+    {
+      "from": "N4",
+      "to": "N5"
+    },
+    {
+      "from": "N5",
+      "to": "N6"
+    },
+    {
+      "from": "N6",
+      "to": "N7"
+    },
+    {
+      "from": "N7",
+      "to": "N3"
+    },
+    {
+      "from": "N8",
+      "to": "N9"
+    },
+    {
+      "from": "N9",
+      "to": "N10"
+    },
+    {
+      "from": "N10",
+      "to": "N11"
+    },
+    {
+      "from": "N11",
+      "to": "N12"
+    },
+    {
+      "from": "N12",
+      "to": "N8"
+    },
+    {
+      "from": "N13",
+      "to": "N14"
+    },
+    {
+      "from": "N14",
+      "to": "N15"
+    },
+    {
+      "from": "N15",
+      "to": "N16"
+    },
+    {
+      "from": "N16",
+      "to": "N17"
+    },
+    {
+      "from": "N17",
+      "to": "N18"
+    },
+    {
+      "from": "N18",
+      "to": "N19"
+    },
+    {
+      "from": "N19",
+      "to": "N20"
+    }
+  ]
+}
